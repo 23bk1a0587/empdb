@@ -1,4 +1,3 @@
-qrcode
-gtts
 streamlit
-uuid
+sqlite3
+pandas
